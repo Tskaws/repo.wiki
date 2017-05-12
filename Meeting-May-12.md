@@ -24,3 +24,5 @@
 * Ability to export/save to external calendar
 * Suggested Activities
 * Push notifications
+* RSVP
+  * popularity feed
