@@ -1,4 +1,4 @@
-## Required features
+# Required features
 Display calendar
 
 ## Stretch Goals
@@ -12,5 +12,7 @@ Display calendar
   * semester
 * Ability to follow activities
 * Ability to review/rate previous activities
+  * Upvote/downvote
 * Ability to share on social media
 * Ability to export/save to external calendar
+* Suggested Activities
