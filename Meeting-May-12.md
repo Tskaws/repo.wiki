@@ -17,9 +17,10 @@
 ## Stretch Goals
 * Web view - ability to view web site in app (like to buy tickets)
 * On-boarding (tutorial / suggested topics)
-* Categorized activities (outdoors, service, life skills)
+* **Categorized activities (outdoors, service, life skills)**
 * Ability to follow activities
-* Ability to review/rate previous activities
+* **Ability to review/rate previous activities**
   * Upvote/downvote
 * Ability to export/save to external calendar
 * Suggested Activities
+* Push notifications
