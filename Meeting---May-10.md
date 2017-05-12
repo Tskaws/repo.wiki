@@ -24,5 +24,6 @@ For sure:
 * Learn how to do XML Reading
 * Learn how to Send HTTP requests
 * Data Structure (in Friday's meeting)
+
 Stretch:
 * Save XML file as a JSON object
