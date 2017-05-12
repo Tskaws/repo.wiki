@@ -14,7 +14,7 @@
   * semester
 * Ability to save/favorite activities
 
-## Stretch Goals
+## Stretch Goals (bold ones are priority ideas)
 * Web view - ability to view web site in app (like to buy tickets)
 * On-boarding (tutorial / suggested topics)
 * **Categorized activities (outdoors, service, life skills)**
