@@ -26,3 +26,4 @@
 * Push notifications
 * RSVP
   * popularity feed
+* Comments
