@@ -1,11 +1,11 @@
-# RISKS
+# Risks
   1. It's ugly and we spend too long to make it pretty.
   2. Parsing XML
   3. Changing direction too many times
   4. Git issues
   5. Server problems
 
-# SOLUTIONS
+# Solutions
   1. Just make sure it's functional first. Then we'll focus on design/prettiness
   2. Prioritize it.
   3. Get vision for what it should be before doing a ton.
